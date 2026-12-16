@@ -1,14 +1,14 @@
-<svg width="526" height="184" viewBox="0 0 526 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mais repositórios: Veja todos os meus projetos">
+<svg width="526" height="205" viewBox="0 0 526 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mais repositórios: Veja todos os meus projetos">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="526" y2="184" gradientUnits="userSpaceOnUse"><stop stop-color="#07131B"/><stop offset="0.58" stop-color="#0C1624"/><stop offset="1" stop-color="#111024"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="526" y2="184" gradientUnits="userSpaceOnUse"><stop stop-color="#1AA8D8"/><stop offset="0.5" stop-color="#65D9FF"/><stop offset="1" stop-color="#B66BDE"/></linearGradient></defs>
-<rect x="1" y="1" width="524" height="182" rx="20" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
-<path d="M1 48H525" stroke="#235D83" stroke-width="1"/>
+<rect x="1" y="1" width="524" height="203" rx="20" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
+<path d="M1 52H525" stroke="#235D83" stroke-width="1"/>
 <circle cx="23" cy="25" r="5" fill="#F6D365"/>
 <text x="39" y="30" font-family="monospace" font-size="13" fill="#65D9FF">Mais repositórios</text>
 <text x="25" y="83" font-family="monospace" font-size="21" font-weight="700" fill="#70DFFF">Veja todos os meus projetos</text>
 <text x="25" y="113" font-family="monospace" font-size="13" fill="#B9C8D8">WilliamSZatt · GitHub</text>
-<rect x="25" y="137" width="180" height="25" rx="12.5" fill="#102B3D" stroke="#1E86AD"/>
-<text x="115" y="154" text-anchor="middle" font-family="monospace" font-size="12" fill="#70DFFF">abrir repositório</text>
-<circle cx="466" cy="108" r="27" fill="#0A111B" stroke="#F6D365" stroke-width="7" opacity="0.95"/>
-<circle cx="466" cy="108" r="19" fill="#101C2B" stroke="#294C65" stroke-width="1"/>
+<rect x="25" y="150" width="180" height="25" rx="12.5" fill="#102B3D" stroke="#1E86AD"/>
+<text x="115" y="167" text-anchor="middle" font-family="monospace" font-size="12" fill="#70DFFF">abrir repositório</text>
+<circle cx="466" cy="121" r="27" fill="#0A111B" stroke="#F6D365" stroke-width="7" opacity="0.95"/>
+<circle cx="466" cy="121" r="19" fill="#101C2B" stroke="#294C65" stroke-width="1"/>
 <text x="466" y="114" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#F6D365">↗</text>
 </svg>
