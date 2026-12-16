@@ -9,15 +9,11 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica"><img src="./assets/project-clinica.svg" alt="Sistema para Clínica Psicológica" /></a>
-  <a href="https://github.com/WilliamSZatt/condicoes-climaticas"><img src="./assets/project-clima.svg" alt="Condições Climáticas" /></a>
-  <a href="https://github.com/WilliamSZatt/projetos-html-css"><img src="./assets/project-html-css.svg" alt="Projetos de HTML e CSS" /></a>
+  <a href="https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica"><img src="./assets/featured-clinica.svg" alt="Sistema para Clínica Psicológica" /></a>
+  <a href="https://github.com/WilliamSZatt/condicoes-climaticas"><img src="./assets/featured-clima.svg" alt="Condições Climáticas" /></a>
   <br/>
-  <a href="https://github.com/WilliamSZatt/objetos-em-html-css"><img src="./assets/project-objetos.svg" alt="Objetos em HTML e CSS" /></a>
-  <a href="https://github.com/WilliamSZatt/codigos"><img src="./assets/project-codigos.svg" alt="Códigos em JavaScript" /></a>
-  <a href="https://github.com/WilliamSZatt/python"><img src="./assets/project-python.svg" alt="Projetos em Python" /></a>
-  <br/>
-  <a href="https://github.com/WilliamSZatt?tab=repositories"><img src="./assets/project-all.svg" alt="Ver todos os repositórios de WilliamSZatt" /></a>
+  <a href="https://github.com/WilliamSZatt/projetos-html-css"><img src="./assets/featured-html-css.svg" alt="Projetos de HTML e CSS" /></a>
+  <a href="https://github.com/WilliamSZatt?tab=repositories"><img src="./assets/featured-all.svg" alt="Ver todos os repositórios de WilliamSZatt" /></a>
 </p>
 
 </details>
