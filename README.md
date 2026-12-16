@@ -34,7 +34,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=WilliamSZatt&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170193216%3Fv%3D4" alt="William Serafin Zatt stack visual" />
+  <img src="./assets/stack-card.svg" alt="Tecnologias de William Serafin Zatt, sem HTML" />
 </p>
 
 </details>

@@ -1,0 +1,26 @@
+<svg width="1122" height="250" viewBox="0 0 1122 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tecnologias de William Serafin Zatt">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1122" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#07131B"/><stop offset="0.58" stop-color="#0C1624"/><stop offset="1" stop-color="#111024"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1122" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#1AA8D8"/><stop offset="0.5" stop-color="#65D9FF"/><stop offset="1" stop-color="#B66BDE"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1120" height="248" rx="22" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
+<path d="M34 58H1088" stroke="#235D83"/>
+<circle cx="35" cy="31" r="5" fill="#58D7FF"/>
+<text x="53" y="37" font-family="monospace" font-size="15" letter-spacing="2" fill="#65D9FF">STACK.TECHNOLOGIES</text>
+<text x="980" y="37" font-family="monospace" font-size="13" fill="#B9C8D8">11 skills</text>
+
+<g font-family="monospace" font-size="15" font-weight="700">
+  <rect x="42" y="84" width="180" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="132" y="110" text-anchor="middle" fill="#70DFFF">JavaScript</text>
+  <rect x="236" y="84" width="160" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="316" y="110" text-anchor="middle" fill="#70DFFF">TypeScript</text>
+  <rect x="410" y="84" width="130" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="475" y="110" text-anchor="middle" fill="#70DFFF">React</text>
+  <rect x="554" y="84" width="145" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="626" y="110" text-anchor="middle" fill="#70DFFF">Node.js</text>
+  <rect x="713" y="84" width="115" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="770" y="110" text-anchor="middle" fill="#70DFFF">Java</text>
+  <rect x="842" y="84" width="125" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="904" y="110" text-anchor="middle" fill="#70DFFF">Python</text>
+
+  <rect x="42" y="151" width="115" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="99" y="177" text-anchor="middle" fill="#70DFFF">PHP</text>
+  <rect x="171" y="151" width="145" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="243" y="177" text-anchor="middle" fill="#70DFFF">MySQL</text>
+  <rect x="330" y="151" width="180" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="420" y="177" text-anchor="middle" fill="#70DFFF">PostgreSQL</text>
+  <rect x="524" y="151" width="105" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="576" y="177" text-anchor="middle" fill="#70DFFF">Git</text>
+  <rect x="643" y="151" width="130" height="42" rx="21" fill="#102B3D" stroke="#1E86AD"/><text x="708" y="177" text-anchor="middle" fill="#70DFFF">GitHub</text>
+</g>
+</svg>
