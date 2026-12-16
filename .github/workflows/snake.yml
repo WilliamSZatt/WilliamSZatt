@@ -22,6 +22,23 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=39d353&color_dots=161b22,0e4429,006d32,26a641,39d353
 
+      - name: Keep contribution cells green
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          for svg in Path("dist").glob("*.svg"):
+              content = svg.read_text()
+              content = re.sub(
+                  r"(\.c\.[a-z0-9]+\{fill:var\(--c[1-4]\);)animation-name:[^}]+",
+                  r"\1",
+                  content,
+              )
+              svg.write_text(content)
+          PY
+
       - name: Publish generated SVG
         uses: peaceiris/actions-gh-pages@v4
         with:
