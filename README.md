@@ -60,9 +60,12 @@ Também possuo cursos em JavaScript, React, Python, Git e GitHub, além de conhe
 </p>
 
 <p align="center">
-  <a href="https://github.com/WilliamSZatt">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/williamzatt">LinkedIn</a> ·
-  <a href="mailto:williamszatt.dev@gmail.com">E-mail</a>
+  <a href="https://www.linkedin.com/in/williamzatt">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=61DAFF&labelColor=101827" alt="LinkedIn">
+  </a>
+  <a href="mailto:williamszatt.dev@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&logo=gmail&logoColor=61DAFF&labelColor=101827" alt="E-mail">
+  </a>
 </p>
 
 </details>
