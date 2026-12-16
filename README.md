@@ -54,7 +54,7 @@ Também possuo cursos em JavaScript, React, Python, Git e GitHub, além de conhe
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=WilliamSZatt&theme=neon" alt="William Serafin Zatt contribution activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WilliamSZatt&bg_color=0C1624&color=70DFFF&line=1AA8D8&point=65D9FF&area_color=1AA8D8&area=true&hide_border=true" alt="Atividade de contribuições de William Serafin Zatt" />
 </p>
 
 </details>
