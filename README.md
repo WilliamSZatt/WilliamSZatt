@@ -4,8 +4,6 @@
 
 <p align="center"><b>William Serafin Zatt</b> · Tecnólogo em Análise e Desenvolvimento de Sistemas<br/><sub>Desenvolvendo soluções e transformando ideias em aplicações.</sub></p>
 
-<p align="center"><a href="https://github.com/WilliamSZatt">GitHub</a> · <a href="https://www.linkedin.com/in/williamzatt">LinkedIn</a> · <a href="mailto:williamszatt.dev@gmail.com">E-mail</a></p>
-
 <details open>
 <summary><b>📌 Projetos em destaque</b></summary>
 <br/>
@@ -61,6 +59,10 @@ Também possuo cursos em JavaScript, React, Python, Git e GitHub, além de conhe
   <img src="https://www.gitskins.com/api/section/social?username=WilliamSZatt&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170193216%3Fv%3D4" alt="William Serafin Zatt social visual" />
 </p>
 
-</details>
+<p align="center">
+  <a href="https://github.com/WilliamSZatt">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/williamzatt">LinkedIn</a> ·
+  <a href="mailto:williamszatt.dev@gmail.com">E-mail</a>
+</p>
 
-<p align="center"><sub>William Serafin Zatt · Perfil desenvolvido com <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+</details>
