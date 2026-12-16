@@ -8,13 +8,24 @@
 <summary><b>📌 Projetos em destaque</b></summary>
 <br/>
 
-<p align="center">
-  <a href="https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica"><img src="./assets/featured-clinica.svg" alt="Sistema para Clínica Psicológica" /></a>
-  <a href="https://github.com/WilliamSZatt/condicoes-climaticas"><img src="./assets/featured-clima.svg" alt="Condições Climáticas" /></a>
-  <br/>
-  <a href="https://github.com/WilliamSZatt/projetos-html-css"><img src="./assets/featured-html-css.svg" alt="Projetos de HTML e CSS" /></a>
-  <a href="https://github.com/WilliamSZatt?tab=repositories"><img src="./assets/featured-all.svg" alt="Ver todos os repositórios de WilliamSZatt" /></a>
-</p>
+<table align="center" border="0">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica"><img src="./assets/featured-clinica.svg" alt="Sistema para Clínica Psicológica" width="100%" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/WilliamSZatt/condicoes-climaticas"><img src="./assets/featured-clima.svg" alt="Condições Climáticas" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/WilliamSZatt/projetos-html-css"><img src="./assets/featured-html-css.svg" alt="Projetos de HTML e CSS" width="100%" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/WilliamSZatt?tab=repositories"><img src="./assets/featured-all.svg" alt="Ver todos os repositórios de WilliamSZatt" width="100%" /></a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
