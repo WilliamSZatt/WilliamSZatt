@@ -1,0 +1,8 @@
+<svg width="322" height="104" viewBox="0 0 322 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Python: Exemplos e projetos">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="322" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#07131B"/><stop offset="1" stop-color="#111024"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="322" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#1AA8D8"/><stop offset="0.5" stop-color="#65D9FF"/><stop offset="1" stop-color="#B66BDE"/></linearGradient></defs>
+<rect x="1" y="1" width="320" height="102" rx="18" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
+<circle cx="27" cy="27" r="5" fill="#58D7FF"/>
+<text x="48" y="33" font-family="Arial,sans-serif" font-size="12" fill="#65D9FF">PROJECT</text>
+<text x="24" y="66" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#70DFFF">Python</text>
+<text x="24" y="87" font-family="Arial,sans-serif" font-size="12" fill="#B9C8D8">Exemplos e projetos</text>
+</svg>

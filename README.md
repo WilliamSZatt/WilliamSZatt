@@ -9,15 +9,16 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=WilliamSZatt&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170193216%3Fv%3D4" alt="William Serafin Zatt projects visual" />
+  <a href="https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica"><img src="./assets/project-clinica.svg" alt="Sistema para Clínica Psicológica" /></a>
+  <a href="https://github.com/WilliamSZatt/condicoes-climaticas"><img src="./assets/project-clima.svg" alt="Condições Climáticas" /></a>
+  <a href="https://github.com/WilliamSZatt/projetos-html-css"><img src="./assets/project-html-css.svg" alt="Projetos de HTML e CSS" /></a>
+  <br/>
+  <a href="https://github.com/WilliamSZatt/objetos-em-html-css"><img src="./assets/project-objetos.svg" alt="Objetos em HTML e CSS" /></a>
+  <a href="https://github.com/WilliamSZatt/codigos"><img src="./assets/project-codigos.svg" alt="Códigos em JavaScript" /></a>
+  <a href="https://github.com/WilliamSZatt/python"><img src="./assets/project-python.svg" alt="Projetos em Python" /></a>
+  <br/>
+  <a href="https://github.com/WilliamSZatt?tab=repositories"><img src="./assets/project-all.svg" alt="Ver todos os repositórios de WilliamSZatt" /></a>
 </p>
-
-- [Sistema_Clinica_Psicologica](https://github.com/WilliamSZatt/Sistema_Clinica_Psicologica) · Sistema de clínica psicológica com JavaScript, Node.js e MySQL
-- [condicoes-climaticas](https://github.com/WilliamSZatt/condicoes-climaticas) · Aplicação para consultar condições climáticas por cidade
-- [projetos-html-css](https://github.com/WilliamSZatt/projetos-html-css) · Repositório de projetos de HTML e CSS
-- [objetos-em-html-css](https://github.com/WilliamSZatt/objetos-em-html-css) · Objetos e componentes criados com HTML e CSS
-- [codigos](https://github.com/WilliamSZatt/codigos) · Códigos e explicações desenvolvidos em JavaScript
-- [python](https://github.com/WilliamSZatt/python) · Exemplos e projetos desenvolvidos em Python
 
 </details>
 
