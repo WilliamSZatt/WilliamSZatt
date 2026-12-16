@@ -8,7 +8,7 @@
 <text x="25" y="113" font-family="monospace" font-size="13" fill="#B9C8D8">WilliamSZatt · GitHub</text>
 <rect x="25" y="137" width="180" height="25" rx="12.5" fill="#102B3D" stroke="#1E86AD"/>
 <text x="115" y="154" text-anchor="middle" font-family="monospace" font-size="12" fill="#70DFFF">abrir repositório</text>
-<circle cx="466" cy="108" r="38" fill="#0A111B" stroke="#F6D365" stroke-width="7" opacity="0.95"/>
-<circle cx="466" cy="108" r="26" fill="#101C2B" stroke="#294C65" stroke-width="1"/>
-<text x="466" y="114" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#F6D365">↗</text>
+<circle cx="466" cy="108" r="27" fill="#0A111B" stroke="#F6D365" stroke-width="7" opacity="0.95"/>
+<circle cx="466" cy="108" r="19" fill="#101C2B" stroke="#294C65" stroke-width="1"/>
+<text x="466" y="114" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#F6D365">↗</text>
 </svg>
