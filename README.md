@@ -54,7 +54,7 @@ Também possuo cursos em JavaScript, React, Python, Git e GitHub, além de conhe
 <br/>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/1AA8D8/WilliamSZatt" alt="Atividade de contribuições de William Serafin Zatt" />
+  <img src="https://raw.githubusercontent.com/WilliamSZatt/WilliamSZatt/output/github-contribution-grid-snake.svg" alt="Atividade animada de contribuições de William Serafin Zatt" />
 </p>
 
 </details>
