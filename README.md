@@ -56,16 +56,7 @@ Também possuo cursos em JavaScript, React, Python, Git e GitHub, além de conhe
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=WilliamSZatt&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170193216%3Fv%3D4" alt="William Serafin Zatt social visual" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/williamzatt">
-    <img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=61DAFF&labelColor=101827" alt="LinkedIn">
-  </a>
-  <a href="mailto:williamszatt.dev@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&logo=gmail&logoColor=61DAFF&labelColor=101827" alt="E-mail">
-  </a>
+  <img src="./assets/contact-card.svg" alt="Contatos de William Serafin Zatt: GitHub, LinkedIn e E-mail" />
 </p>
 
 </details>

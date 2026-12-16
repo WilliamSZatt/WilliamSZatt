@@ -1,0 +1,54 @@
+<svg width="1122" height="257" viewBox="0 0 1122 257" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Contatos de William Serafin Zatt</title>
+  <desc id="desc">Cards de GitHub, LinkedIn e E-mail com links de contato.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1122" y2="257" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07131B"/>
+      <stop offset="0.5" stop-color="#0C1624"/>
+      <stop offset="1" stop-color="#111024"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1122" y2="257" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1AA8D8"/>
+      <stop offset="0.5" stop-color="#65D9FF"/>
+      <stop offset="1" stop-color="#B66BDE"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1122" height="257" rx="26" fill="#090D14"/>
+  <ellipse cx="560" cy="30" rx="470" ry="90" fill="#0D9DC1" opacity="0.18" filter="url(#softGlow)"/>
+  <rect x="10" y="10" width="1102" height="237" rx="25" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
+  <rect x="42" y="42" width="1038" height="173" rx="24" fill="#080D16" stroke="#235D83" stroke-width="1.5"/>
+
+  <g filter="url(#glow)">
+    <a href="https://github.com/WilliamSZatt" target="_blank">
+      <rect x="105" y="90" width="272" height="78" rx="39" fill="#0A111B" stroke="#58D7FF" stroke-width="2"/>
+      <circle cx="151" cy="129" r="23" fill="#172332" stroke="#58D7FF" stroke-width="1.5"/>
+      <text x="151" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">G</text>
+      <text x="188" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#70DFFF">GitHub</text>
+      <text x="188" y="143" font-family="Arial, sans-serif" font-size="14" fill="#B9C8D8">@WilliamSZatt</text>
+    </a>
+
+    <a href="https://www.linkedin.com/in/williamzatt" target="_blank">
+      <rect x="425" y="90" width="272" height="78" rx="39" fill="#0A111B" stroke="#58D7FF" stroke-width="2"/>
+      <circle cx="471" cy="129" r="23" fill="#172332" stroke="#58D7FF" stroke-width="1.5"/>
+      <text x="471" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">in</text>
+      <text x="508" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#70DFFF">LinkedIn</text>
+      <text x="508" y="143" font-family="Arial, sans-serif" font-size="14" fill="#B9C8D8">/williamzatt</text>
+    </a>
+
+    <a href="mailto:williamszatt.dev@gmail.com" target="_blank">
+      <rect x="745" y="90" width="272" height="78" rx="39" fill="#0A111B" stroke="#58D7FF" stroke-width="2"/>
+      <circle cx="791" cy="129" r="23" fill="#172332" stroke="#58D7FF" stroke-width="1.5"/>
+      <text x="791" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">@</text>
+      <text x="828" y="121" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#70DFFF">E-mail</text>
+      <text x="828" y="143" font-family="Arial, sans-serif" font-size="12" fill="#B9C8D8">williamszatt.dev@gmail.com</text>
+    </a>
+  </g>
+</svg>
